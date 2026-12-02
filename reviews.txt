@@ -1,0 +1,12 @@
+2026-10-01|lunch|Paneer|4|Aman|Soft paneer, good gravy
+2026-10-02|lunch|Paneer|5|Riya|Best lunch of the week
+2026-10-03|lunch|Paneer|5|Kabir|Perfectly cooked, would eat daily
+2026-10-01|dinner|Dal|2|Dev|Too watery and bland
+2026-10-02|dinner|Dal|3|Simran|Okay but needs more salt
+2026-10-03|dinner|Dal|2|Rohan|Tasted the same as yesterday
+2026-10-04|breakfast|Poha|3|Karan|Needs more lemon
+2026-10-05|breakfast|Poha|4|Ananya|Fresh and hot, nice peanuts
+2026-10-06|breakfast|Poha|4|Ishaan|Good start to the day
+2026-10-07|lunch|Rice|2|Neha|Rice was undercooked
+2026-10-08|lunch|Rice|1|Arjun|Sticky and cold
+2026-10-09|lunch|Rice|1|Meera|Found a stone in it

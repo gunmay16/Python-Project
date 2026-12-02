@@ -1,0 +1,17 @@
+date,meal,dish,rating
+2026-10-01,lunch,Paneer,4
+2026-10-02,lunch,Paneer,5
+2026-10-03,lunch,Paneer,5
+2026-10-01,dinner,Dal,2
+2026-10-02,dinner,Dal,3
+2026-10-03,dinner,Dal,2
+2026-10-04,breakfast,Poha,3
+2026-10-05,breakfast,Poha,4
+2026-10-06,breakfast,Poha,4
+2026-10-07,lunch,Rice,2
+2026-10-08,lunch,Rice,1
+2026-10-09,lunch,Rice,1
+2026-13-01,lunch,Rice,3
+2026-10-10,snacks,Samosa,4
+2026-10-10,lunch,Rice,9
+2026-10-10,lunch,,4
